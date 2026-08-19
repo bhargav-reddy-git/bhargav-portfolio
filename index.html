@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhargav Reddy S — Data Analyst</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FFFFFF;
+    --text:#1A1A1A;
+    --text-dim:#5B5B5B;
+    --border:#E3E3E3;
+    --accent:#1F4B99;
+    --panel:#F7F7F8;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Inter', -apple-system, sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-decoration:none;}
+  a:hover{text-decoration:underline;}
+
+  .wrap{max-width:760px; margin:0 auto; padding:0 24px;}
+
+  nav{
+    position:sticky; top:0; z-index:50;
+    background:rgba(255,255,255,0.92); backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--border);
+  }
+  nav .wrap{display:flex; align-items:center; justify-content:space-between; height:60px;}
+  .brand{font-weight:600; font-size:15px;}
+  .navlinks{display:flex; gap:24px; font-size:14px;}
+  .navlinks a{color:var(--text-dim); text-decoration:none;}
+  .navlinks a:hover{color:var(--accent); text-decoration:none;}
+  @media(max-width:600px){ .navlinks{display:none;} }
+
+  header.hero{padding:64px 0 48px;}
+  .hero-title{font-size:32px; font-weight:700; line-height:1.25;}
+  .hero-role{font-size:17px; color:var(--text-dim); margin-top:6px; font-weight:500;}
+  .hero-sub{color:var(--text-dim); font-size:15.5px; margin-top:16px; max-width:600px;}
+  .hero-links{display:flex; gap:14px; margin-top:24px; flex-wrap:wrap;}
+  .btn{
+    font-size:14px; padding:9px 16px; border-radius:6px; text-decoration:none;
+    border:1px solid var(--border); color:var(--text); transition:all .15s;
+  }
+  .btn.primary{background:var(--accent); color:#fff; border-color:var(--accent); font-weight:600;}
+  .btn:hover{border-color:var(--accent); color:var(--accent); text-decoration:none;}
+  .btn.primary:hover{background:#173a7a; color:#fff;}
+
+  section{padding:44px 0; border-top:1px solid var(--border);}
+  .section-title{font-size:20px; font-weight:700; margin-bottom:18px;}
+
+  .about-text{color:var(--text-dim); font-size:15.5px; max-width:660px;}
+  .about-text strong{color:var(--text); font-weight:600;}
+
+  .skills-grid{display:grid; grid-template-columns:150px 1fr; row-gap:14px; column-gap:16px;}
+  .skill-key{font-weight:600; font-size:13.5px; color:var(--text); padding-top:2px;}
+  .skill-val{color:var(--text-dim); font-size:14.5px;}
+  @media(max-width:600px){
+    .skills-grid{grid-template-columns:1fr;}
+    .skill-key{padding-top:0;}
+  }
+
+  .project{
+    border:1px solid var(--border); border-radius:8px;
+    padding:24px; margin-bottom:18px; background:var(--panel);
+  }
+  .project-title{font-size:17px; font-weight:700;}
+  .project-stack{color:var(--text-dim); font-size:13px; margin-top:4px;}
+  .project-desc{color:var(--text-dim); font-size:14.5px; margin:14px 0;}
+  .project-desc strong{color:var(--text); font-weight:600;}
+  .metrics{display:flex; gap:24px; flex-wrap:wrap; margin:16px 0; padding:14px 0; border-top:1px solid var(--border); border-bottom:1px solid var(--border);}
+  .metric .num{font-size:19px; font-weight:700; color:var(--accent);}
+  .metric .lbl{font-size:12px; color:var(--text-dim); margin-top:2px;}
+  .project-link{font-size:14px; font-weight:600; margin-top:4px; display:inline-block;}
+
+  .edu-card{border-bottom:1px solid var(--border); padding:18px 0;}
+  .edu-card:last-child{border-bottom:none;}
+  .edu-top{display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:8px;}
+  .edu-degree{font-size:16px; font-weight:700;}
+  .edu-date{font-size:13.5px; color:var(--text-dim);}
+  .edu-school{color:var(--text-dim); font-size:14.5px; margin-top:4px;}
+  .edu-gpa{margin-top:8px; font-size:14px; font-weight:600; color:var(--accent);}
+  .coursework{margin-top:10px; font-size:13.5px; color:var(--text-dim); line-height:1.7;}
+  .coursework strong{color:var(--text);}
+
+  footer{padding:48px 0 40px; border-top:1px solid var(--border);}
+  .contact-grid{display:flex; gap:14px; flex-wrap:wrap; margin-top:18px;}
+  .contact-item{
+    border:1px solid var(--border); border-radius:6px; padding:12px 16px;
+    font-size:14px; color:var(--text-dim); text-decoration:none; transition:all .15s;
+    flex:1; min-width:190px;
+  }
+  .contact-item:hover{border-color:var(--accent); color:var(--accent); text-decoration:none;}
+  .contact-item .k{display:block; font-size:11px; color:#8A8A8A; margin-bottom:3px; text-transform:uppercase; letter-spacing:.04em;}
+  .foot-note{margin-top:28px; color:#9A9A9A; font-size:12.5px;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="brand">Bhargav Reddy S</div>
+    <div class="navlinks">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-title">Bhargav Reddy S</div>
+    <div class="hero-role">Aspiring Data Analyst — SQL, Python &amp; Business Intelligence</div>
+    <p class="hero-sub">
+      Computer science student building analytics skills through hands-on projects in data extraction,
+      analysis, and visualization. Comfortable working across the full analytics workflow, from raw data
+      to client-ready recommendations.
+    </p>
+    <div class="hero-links">
+      <a class="btn primary" href="mailto:bhargavareddy.s23@iiits.in">Email me</a>
+      <a class="btn" href="https://www.linkedin.com/in/bhargav-reddy-216483343/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/bhargav-reddy-git" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="tel:+916303405633">+91 63034 05633</a>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-title">Summary</div>
+    <p class="about-text">
+      Computer Science undergraduate at IIIT Sri City with hands-on experience identifying business needs,
+      extracting and validating data from databases and APIs, and turning findings into <strong>clear, actionable
+      recommendations</strong>. Skilled in <strong>Python, SQL, and Power BI</strong> for analysis and visualization, with
+      growing experience applying <strong>large language models and generative AI tools</strong> to speed up research
+      and produce client-facing deliverables. Google Data Analytics Professional Certificate holder.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="section-title">Skills</div>
+    <div class="skills-grid">
+      <div class="skill-key">Languages</div>
+      <div class="skill-val">Python, SQL, C++</div>
+
+      <div class="skill-key">Databases</div>
+      <div class="skill-val">MySQL</div>
+
+      <div class="skill-key">Libraries</div>
+      <div class="skill-val">Pandas, NumPy, Matplotlib, Next.js, Express</div>
+
+      <div class="skill-key">Tools &amp; Platforms</div>
+      <div class="skill-val">Excel, Power BI, GitHub, Git, Jira, Linux</div>
+
+      <div class="skill-key">Core Strengths</div>
+      <div class="skill-val">Analytical Thinking, Team Collaboration, Communication, Documentation, Growth Mindset</div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="section-title">Projects</div>
+
+    <div class="project">
+      <div class="project-title">Customer Shopping Behavior Analysis</div>
+      <div class="project-stack">Python (Pandas) · MySQL · Power BI</div>
+      <p class="project-desc">
+        Retail analytics project built to identify the business drivers behind customer spending patterns.
+        Cleaned and analyzed <strong>3,900 customer transactions</strong> across 18 features, wrote <strong>10 MySQL
+        business queries</strong> for customer segmentation and product performance, and built an interactive
+        <strong>Power BI dashboard</strong> to deliver actionable insights on discount dependency and revenue drivers.
+      </p>
+      <div class="metrics">
+        <div class="metric"><div class="num">3,900</div><div class="lbl">transactions analyzed</div></div>
+        <div class="metric"><div class="num">18</div><div class="lbl">features cleaned</div></div>
+        <div class="metric"><div class="num">10</div><div class="lbl">SQL queries written</div></div>
+        <div class="metric"><div class="num">1</div><div class="lbl">Power BI dashboard</div></div>
+      </div>
+      <p class="project-desc" style="margin-bottom:4px;">
+        <strong>Key findings:</strong> loyal customers made up the majority of shoppers; Young Adults generated
+        the highest revenue; several products showed high discount dependency; subscriber and non-subscriber
+        spend were nearly identical.
+      </p>
+      <a class="project-link" href="https://github.com/bhargav-reddy-git/customer-shopping-behavior-analysis" target="_blank" rel="noopener">View repository →</a>
+    </div>
+
+    <div class="project">
+      <div class="project-title">AI-Powered Market Research Assistant</div>
+      <div class="project-stack">Python · MySQL · Gemini API · python-pptx</div>
+      <p class="project-desc">
+        Automated competitor market research pipeline that mirrors a real analyst workflow end to end: a scraper
+        pulls competitor pricing data via APIs into MySQL, Pandas validates and computes pricing statistics,
+        an <strong>LLM (Gemini)</strong> generates a structured strategic write-up from the validated numbers, and the
+        pipeline auto-builds a <strong>5-slide, client-ready PowerPoint report</strong> with a pricing chart.
+      </p>
+      <p class="project-desc" style="margin-bottom:4px;">
+        A practical example of applying generative AI tools to solve a business research problem and deliver
+        a presentation-ready output without manual formatting.
+      </p>
+      <a class="project-link" href="https://github.com/bhargav-reddy-git/AI-Powered-Market-Research-Assistant" target="_blank" rel="noopener">View repository →</a>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="section-title">Education &amp; Certifications</div>
+
+    <div class="edu-card">
+      <div class="edu-top">
+        <div class="edu-degree">B.Tech, Computer Science and Engineering</div>
+        <div class="edu-date">Aug 2023 – May 2027</div>
+      </div>
+      <div class="edu-school">Indian Institute of Information Technology, Sri City · Andhra Pradesh, India</div>
+      <div class="edu-gpa">GPA: 7.98 / 10.0</div>
+      <div class="coursework">
+        <strong>Relevant coursework:</strong> Database Management Systems, Statistics &amp; Probability,
+        Machine Learning, Data Visualization, Data Structures &amp; Algorithms, Object-Oriented Programming
+      </div>
+    </div>
+
+    <div class="edu-card">
+      <div class="edu-top">
+        <div class="edu-degree">Google Data Analytics Professional Certificate</div>
+        <div class="edu-date">Google / Coursera</div>
+      </div>
+      <div class="edu-school">Covers the full data analysis lifecycle: preparation, processing, analysis, visualization, and sharing.</div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="section-title">Contact</div>
+    <div class="contact-grid">
+      <a class="contact-item" href="mailto:bhargavareddy.s23@iiits.in"><span class="k">Email</span>bhargavareddy.s23@iiits.in</a>
+      <a class="contact-item" href="tel:+916303405633"><span class="k">Phone</span>+91 63034 05633</a>
+      <a class="contact-item" href="https://www.linkedin.com/in/bhargav-reddy-216483343/" target="_blank" rel="noopener"><span class="k">LinkedIn</span>/in/bhargav-reddy-216483343</a>
+      <a class="contact-item" href="https://github.com/bhargav-reddy-git" target="_blank" rel="noopener"><span class="k">GitHub</span>/bhargav-reddy-git</a>
+    </div>
+    <div class="foot-note">Thanks for reading — happy to walk through any project in more detail.</div>
+  </div>
+</footer>
+
+</body>
+</html>
